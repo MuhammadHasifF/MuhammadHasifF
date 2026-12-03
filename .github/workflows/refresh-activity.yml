@@ -23,8 +23,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Detect the repository's Git object format
+        shell: bash
+        run: |
+          remote_ref=$(git ls-remote --exit-code "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "$GITHUB_REF")
+          read -r object_id _ <<< "$remote_ref"
+          case "${#object_id}" in
+            40) echo 'GIT_DEFAULT_HASH=sha1' >> "$GITHUB_ENV" ;;
+            64) echo 'GIT_DEFAULT_HASH=sha256' >> "$GITHUB_ENV" ;;
+            *) echo 'Unexpected Git object ID for the profile branch.' >&2; exit 1 ;;
+          esac
       - name: Check out profile repository
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.ref }}
       - name: Refresh public contribution data
         env:
           GITHUB_TOKEN: ${{ github.token }}
