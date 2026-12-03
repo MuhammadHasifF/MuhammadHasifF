@@ -1,10 +1,10 @@
-<a href="https://dev-hasif.vercel.app"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/hero.svg" width="100%" alt="Muhammad Hasif — AI engineering, computer vision and data systems"/></a>
+<a href="https://devhasif.vercel.app"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/hero.svg" width="100%" alt="Muhammad Hasif — AI engineering, computer vision and data systems"/></a>
 
 I’m an AI and software developer based in Singapore. My work spans computer vision, multimodal AI, data engineering and full-stack systems, from training and evaluating models to building the pipelines, interfaces and infrastructure around them.
 
 I'm especially interested in how models behave beyond a notebook: reproducible experiments, grounded outputs, measurable performance, privacy-aware workflows and systems that can actually be used. This profile is an index of the code, experiments and collaborative projects behind that work.
 
-**[DevHasif — portfolio & case studies ↗](https://dev-hasif.vercel.app)** · [Repositories](https://github.com/MuhammadHasifF?tab=repositories) · [Contributions](#contributions)
+**[DevHasif — portfolio & case studies ↗](https://devhasif.vercel.app)** · [Repositories](https://github.com/MuhammadHasifF?tab=repositories) · [Contributions](#contributions)
 
 ## Selected projects
 
@@ -148,4 +148,4 @@ Expand a collection to explore its code. **26 project and foundation repositorie
 
 ---
 
-<sub>Case studies and demos: <a href="https://dev-hasif.vercel.app">DevHasif</a> · <a href="https://github.com/MuhammadHasifF/MuhammadHasifF">Profile source</a></sub>
+<sub>Case studies and demos: <a href="https://devhasif.vercel.app">DevHasif</a> · <a href="https://github.com/MuhammadHasifF/MuhammadHasifF">Profile source</a></sub>
