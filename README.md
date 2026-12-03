@@ -1,4 +1,4 @@
-<a href="https://dev-hasif.vercel.app"><img src="./assets/hero.svg" width="100%" alt="Muhammad Hasif — AI engineering, computer vision and data systems. Animated bamboo grove."/></a>
+<a href="https://dev-hasif.vercel.app"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/hero.svg" width="100%" alt="Muhammad Hasif — AI engineering, computer vision and data systems"/></a>
 
 I’m an AI and software developer based in Singapore. My work spans computer vision, multimodal AI, data engineering and full-stack systems, from training and evaluating models to building the pipelines, interfaces and infrastructure around them.
 
@@ -8,46 +8,38 @@ I'm especially interested in how models behave beyond a notebook: reproducible e
 
 ## Selected projects
 
-<img src="./assets/section-01.svg" width="100%" alt="Selected projects — systems, models and products"/>
-
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/MuhammadHasifF/PitchProfile"><img src="https://github.com/MuhammadHasifF/PitchProfile/raw/main/docs/media/match-centre.png" width="100%" alt="PitchProfile match centre"/></a>
-<br><strong><a href="https://github.com/MuhammadHasifF/PitchProfile">PitchProfile</a></strong><br><sub>COMPUTER VISION / SPORTS ANALYTICS</sub>
+<strong><a href="https://github.com/MuhammadHasifF/PitchProfile">PitchProfile</a></strong><br><sub>COMPUTER VISION / SPORTS ANALYTICS</sub>
 <p>Full-match tracking, player identification, event recognition and 40+ statistics. Live inference and a browser-based model demo.</p>
 <code>PyTorch</code> <code>YOLO</code> <code>OpenCV</code><br><a href="https://huggingface.co/spaces/havochadi/pitchprofile-football-detector">Try the model</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/MuhammadHasifF/ParkSmartSG"><img src="https://github.com/MuhammadHasifF/ParkSmartSG/raw/main/docs/images/results.png" width="100%" alt="ParkSmart SG car park search results"/></a>
-<br><strong><a href="https://github.com/MuhammadHasifF/ParkSmartSG">ParkSmart SG</a></strong><br><sub>DATA ENGINEERING / URBAN ANALYTICS</sub>
+<strong><a href="https://github.com/MuhammadHasifF/ParkSmartSG">ParkSmart SG</a></strong><br><sub>DATA ENGINEERING / URBAN ANALYTICS</sub>
 <p>Live HDB and URA feeds, historical availability forecasting, tariff calculations and a dual-database architecture.</p>
 <code>FastAPI</code> <code>PostgreSQL</code> <code>MongoDB</code>
 </td>
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/MuhammadHasifF/ESP32-S3_Configurable_Edge"><img src="https://github.com/MuhammadHasifF/ESP32-S3_Configurable_Edge/raw/main/docs/d6/images/boards-b-c-setup-labeled.png" width="100%" alt="Physical ESP32-S3 boards B and C with flash and LCD"/></a><br/>
 <strong><a href="https://github.com/MuhammadHasifF/ESP32-S3_Configurable_Edge">Configurable Edge Platform</a></strong><br><sub>EMBEDDED ML / REAL-TIME SYSTEMS</sub>
 <p>Three-board MQTT sensing and inference demo. My INT8 benchmarks measured 1.36–3.35× acceleration using ESP-NN on ESP32-S3.</p>
 <code>C/C++</code> <code>µT-Kernel</code> <code>MQTT</code>
 </td>
 <td valign="top">
-<a href="https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity"><img src="https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity/raw/main/docs/img/bench-demo.png" width="100%" alt="Polarity synthetic-board demo mode"/></a><br/>
 <strong><a href="https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity">Polarity</a></strong><br><sub>MULTIMODAL AI / PHYSICAL SYSTEMS</sub>
-<p>Camera-based breadboard feedback with quality gates, schema-validated vision judgments and deterministic verdicts. Image: synthetic demo mode.</p>
+<p>Camera-based breadboard feedback with quality gates, schema-validated vision judgments and deterministic verdicts. </p>
 <code>OpenCV</code> <code>Nemotron</code> <code>FastAPI</code><br><a href="https://youtu.be/ACN0nA6o1I4">Watch the demo</a>
 </td>
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/MuhammadHasifF/SIT_AIChallenge2026_CSIL"><img src="./assets/csil-flow.svg" width="100%" alt="Clinical Skills Intelligence Lab architecture illustration"/></a><br/>
 <strong><a href="https://github.com/MuhammadHasifF/SIT_AIChallenge2026_CSIL">Clinical Skills Intelligence Lab</a></strong><br><sub>HEALTHCARE AI / MULTIMODAL REVIEW</sub>
 <p>Proof of concept for educator review of physiotherapy practice videos, combining pose and audio evidence. Not a clinically validated assessment tool.</p>
 <code>Computer vision</code> <code>Audio</code> <code>Python</code>
 </td>
 <td valign="top">
-<a href="https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp"><img src="./assets/larp-flow.svg" width="100%" alt="Purchase LARP architecture illustration"/></a><br/>
 <strong><a href="https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp">Purchase LARP</a></strong><br><sub>AGENTIC AI / TRANSACTION SYSTEMS</sub>
 <p>Multi-agent procurement with deterministic policy checks, human approval and XRPL testnet settlement.</p>
 <code>Gemini</code> <code>XRPL</code> <code>TypeScript</code><br><a href="https://purchase-larp.vercel.app/">Open project</a>
@@ -55,46 +47,105 @@ I'm especially interested in how models behave beyond a notebook: reproducible e
 </tr>
 </table>
 
-<sub>Selected projects include collaborative work. Descriptions refer to team-built systems; individual contributions are linked below.</sub>
+<sub>Selected projects include collaborative work. Descriptions refer to team-built systems; the contribution feed below records merged pull requests.</sub>
 
 ## Repository index
 
-<img src="./assets/section-02.svg" width="100%" alt="Repository index — all public projects by discipline"/>
+<img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/section-02.svg" width="100%" alt="Repository collections by technical discipline"/>
 
-Explore the full public catalogue by discipline. Every entry links directly to its repository.
+Expand a collection to explore its code. **26 project and foundation repositories**, plus this profile's source.
 
-<table>
-<tr><td width="50%" valign="top"><img src="./assets/index-01.svg" width="100%" alt="Vision &amp; applied AI — 7 repositories"/><br/><br/><a href="https://github.com/MuhammadHasifF/PitchProfile"><strong>PitchProfile</strong></a><br/><sub>Football vision &amp; tracking</sub><br/><br/><a href="https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity"><strong>Polarity</strong></a><br/><sub>Multimodal lab inspection</sub><br/><br/><a href="https://github.com/MuhammadHasifF/SIT_AIChallenge2026_CSIL"><strong>Clinical Skills Intelligence Lab</strong></a><br/><sub>Clinical skills review POC</sub><br/><br/><a href="https://github.com/MuhammadHasifF/AlibabaCloud_Qoder2026"><strong>CampusMind</strong></a><br/><sub>CampusMind · grounded learning</sub><br/><br/><a href="https://github.com/MuhammadHasifF/BrainGit"><strong>BrainGit</strong></a><br/><sub>Personal AI agent</sub><br/><br/><a href="https://github.com/MuhammadHasifF/Math_StudyBot"><strong>Math Study Bot</strong></a><br/><sub>Math learning assistant</sub><br/><br/><a href="https://github.com/MuhammadHasifF/SingHacks2025_MSIG_TravelAssistant"><strong>MSIG Travel Assistant</strong></a><br/><sub>Travel policy assistant</sub><br/><br/></td><td width="50%" valign="top"><img src="./assets/index-02.svg" width="100%" alt="Data &amp; machine learning — 6 repositories"/><br/><br/><a href="https://github.com/MuhammadHasifF/ParkSmartSG"><strong>ParkSmart SG</strong></a><br/><sub>Live parking analytics</sub><br/><br/><a href="https://github.com/MuhammadHasifF/Major_Project_M5Accuracy"><strong>M5 Retail Forecasting</strong></a><br/><sub>Retail demand forecasting</sub><br/><br/><a href="https://github.com/MuhammadHasifF/IBM_Telco_Customer_Churn"><strong>IBM Telco Churn</strong></a><br/><sub>Churn classification</sub><br/><br/><a href="https://github.com/MuhammadHasifF/SGIncomeGrowth_Analysis"><strong>SG Income Growth</strong></a><br/><sub>Singapore income analysis</sub><br/><br/><a href="https://github.com/MuhammadHasifF/StalkingStocks"><strong>StalkingStocks</strong></a><br/><sub>Market data</sub><br/><br/><a href="https://github.com/MuhammadHasifF/Titanic_Lab"><strong>Titanic Lab</strong></a><br/><sub>Classification lab</sub><br/><br/></td></tr>
-<tr><td width="50%" valign="top"><img src="./assets/index-03.svg" width="100%" alt="Edge &amp; software systems — 4 repositories"/><br/><br/><a href="https://github.com/MuhammadHasifF/ESP32-S3_Configurable_Edge"><strong>Configurable Edge Platform</strong></a><br/><sub>Firmware &amp; embedded ML</sub><br/><br/><a href="https://github.com/MuhammadHasifF/SkillSwap"><strong>SkillSwap</strong></a><br/><sub>Service marketplace</sub><br/><br/><a href="https://github.com/MuhammadHasifF/Class_Management_System"><strong>Class Management System</strong></a><br/><sub>Class management</sub><br/><br/><a href="https://github.com/MuhammadHasifF/CyberScouts"><strong>CyberScouts</strong></a><br/><sub>Cybersecurity project</sub><br/><br/></td><td width="50%" valign="top"><img src="./assets/index-04.svg" width="100%" alt="Products &amp; hackathons — 4 repositories"/><br/><br/><a href="https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp"><strong>Purchase LARP</strong></a><br/><sub>Agentic procurement</sub><br/><br/><a href="https://github.com/MuhammadHasifF/KithRelay_TencentCloud2026"><strong>KithRelay</strong></a><br/><sub>Care document reconciliation</sub><br/><br/><a href="https://github.com/MuhammadHasifF/HackRift2025_StepSaveRewards"><strong>StepSave Rewards</strong></a><br/><sub>Rewards prototype</sub><br/><br/><a href="https://github.com/MuhammadHasifF/AncileoMsig_Fork_Payments"><strong>Ancileo / MSIG Payments</strong></a><br/><sub>Payment integration</sub><br/><br/></td></tr>
-<tr><td width="50%" valign="top"><img src="./assets/index-05.svg" width="100%" alt="Web &amp; foundations — 5 repositories"/><br/><br/><a href="https://github.com/MuhammadHasifF/DevHasif"><strong>DevHasif</strong></a><br/><sub>Portfolio source</sub><br/><br/><a href="https://github.com/MuhammadHasifF/MuhammadHasifF.github.io"><strong>GitHub Pages</strong></a><br/><sub>GitHub Pages</sub><br/><br/><a href="https://github.com/MuhammadHasifF/Python_Search_Algorithms"><strong>Python Search Algorithms</strong></a><br/><sub>Search algorithms</sub><br/><br/><a href="https://github.com/MuhammadHasifF/Python_Fundamentals"><strong>Python Fundamentals</strong></a><br/><sub>Python foundations</sub><br/><br/><a href="https://github.com/MuhammadHasifF/Papers_By_Hasif"><strong>Research Papers</strong></a><br/><sub>Paper collection</sub><br/><br/></td><td width="50%" valign="top"><img src="./assets/index-06.svg" width="100%" alt="Profile infrastructure and full repository browser"/><br/><br/><a href="https://github.com/MuhammadHasifF/MuhammadHasifF"><strong>Profile source</strong></a><br/><sub>Artwork, README and activity assets</sub><br/><br/><a href="https://github.com/MuhammadHasifF?tab=repositories"><strong>Browse all repositories ↗</strong></a><br/><sub>GitHub's complete public repository list</sub><br/><br/><a href="https://dev-hasif.vercel.app"><strong>DevHasif ↗</strong></a><br/><sub>Interactive portfolio and case studies</sub></td></tr>
-</table>
+<details>
+<summary><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/category-1.svg" width="23" height="23" alt="" /> &nbsp; <strong>Vision &amp; applied AI</strong> &nbsp;·&nbsp; 7 repositories</summary>
+
+- [PitchProfile](https://github.com/MuhammadHasifF/PitchProfile) — Football vision & tracking
+- [Polarity](https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity) — Multimodal lab inspection
+- [Clinical Skills Intelligence Lab](https://github.com/MuhammadHasifF/SIT_AIChallenge2026_CSIL) — Clinical skills review POC
+- [CampusMind](https://github.com/MuhammadHasifF/AlibabaCloud_Qoder2026) — CampusMind · grounded learning
+- [BrainGit](https://github.com/MuhammadHasifF/BrainGit) — Personal AI agent
+- [Math Study Bot](https://github.com/MuhammadHasifF/Math_StudyBot) — Math learning assistant
+- [MSIG Travel Assistant](https://github.com/MuhammadHasifF/SingHacks2025_MSIG_TravelAssistant) — Travel policy assistant
+
+</details>
+
+<details>
+<summary><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/category-2.svg" width="23" height="23" alt="" /> &nbsp; <strong>Data &amp; machine learning</strong> &nbsp;·&nbsp; 6 repositories</summary>
+
+- [ParkSmart SG](https://github.com/MuhammadHasifF/ParkSmartSG) — Live parking analytics
+- [M5 Retail Forecasting](https://github.com/MuhammadHasifF/Major_Project_M5Accuracy) — Retail demand forecasting
+- [IBM Telco Churn](https://github.com/MuhammadHasifF/IBM_Telco_Customer_Churn) — Churn classification
+- [SG Income Growth](https://github.com/MuhammadHasifF/SGIncomeGrowth_Analysis) — Singapore income analysis
+- [StalkingStocks](https://github.com/MuhammadHasifF/StalkingStocks) — Market data
+- [Titanic Lab](https://github.com/MuhammadHasifF/Titanic_Lab) — Classification lab
+
+</details>
+
+<details>
+<summary><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/category-3.svg" width="23" height="23" alt="" /> &nbsp; <strong>Edge &amp; software systems</strong> &nbsp;·&nbsp; 4 repositories</summary>
+
+- [Configurable Edge Platform](https://github.com/MuhammadHasifF/ESP32-S3_Configurable_Edge) — Firmware & embedded ML
+- [SkillSwap](https://github.com/MuhammadHasifF/SkillSwap) — Service marketplace
+- [Class Management System](https://github.com/MuhammadHasifF/Class_Management_System) — Class management
+- [CyberScouts](https://github.com/MuhammadHasifF/CyberScouts) — Cybersecurity project
+
+</details>
+
+<details>
+<summary><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/category-4.svg" width="23" height="23" alt="" /> &nbsp; <strong>Products &amp; hackathons</strong> &nbsp;·&nbsp; 4 repositories</summary>
+
+- [Purchase LARP](https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp) — Agentic procurement
+- [KithRelay](https://github.com/MuhammadHasifF/KithRelay_TencentCloud2026) — Care document reconciliation
+- [StepSave Rewards](https://github.com/MuhammadHasifF/HackRift2025_StepSaveRewards) — Rewards prototype
+- [Ancileo / MSIG Payments](https://github.com/MuhammadHasifF/AncileoMsig_Fork_Payments) — Payment integration
+
+</details>
+
+<details>
+<summary><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/category-5.svg" width="23" height="23" alt="" /> &nbsp; <strong>Web &amp; foundations</strong> &nbsp;·&nbsp; 5 repositories</summary>
+
+- [DevHasif](https://github.com/MuhammadHasifF/DevHasif) — Portfolio source
+- [GitHub Pages](https://github.com/MuhammadHasifF/MuhammadHasifF.github.io) — GitHub Pages
+- [Python Search Algorithms](https://github.com/MuhammadHasifF/Python_Search_Algorithms) — Search algorithms
+- [Python Fundamentals](https://github.com/MuhammadHasifF/Python_Fundamentals) — Python foundations
+- [Research Papers](https://github.com/MuhammadHasifF/Papers_By_Hasif) — Paper collection
+
+</details>
+
+[Browse all repositories](https://github.com/MuhammadHasifF?tab=repositories) · [Profile source](https://github.com/MuhammadHasifF/MuhammadHasifF)
 
 ## Engineering toolkit
 
-<img src="./assets/section-03.svg" width="100%" alt="Engineering toolkit — languages, frameworks and methods"/>
-
 <table>
-<tr><td width="50%"><img src="./assets/toolkit-01.svg" width="100%" alt="Languages: Python, SQL, TypeScript, JavaScript, C / C++, R"/></td><td width="50%"><img src="./assets/toolkit-02.svg" width="100%" alt="Vision &amp; machine learning: PyTorch, OpenCV, YOLO, scikit-learn, XGBoost, LightGBM"/></td></tr>
-<tr><td width="50%"><img src="./assets/toolkit-03.svg" width="100%" alt="Data &amp; infrastructure: PostgreSQL, MongoDB, pgvector, Docker, Pandas, NumPy"/></td><td width="50%"><img src="./assets/toolkit-04.svg" width="100%" alt="Web &amp; backend: React, Next.js, FastAPI, Django REST, Vite, REST APIs"/></td></tr>
-<tr><td width="50%"><img src="./assets/toolkit-05.svg" width="100%" alt="AI &amp; orchestration: Gemini, Qwen, LangChain, Tool calling, Embeddings, Pydantic"/></td><td width="50%"><img src="./assets/toolkit-06.svg" width="100%" alt="Edge &amp; delivery: ESP32-S3, µT-Kernel, MQTT, Git, Pytest, CI/CD"/></td></tr>
+<tr><td width="50%"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/toolkit-01.svg" width="100%" alt="Languages: Python, SQL, TypeScript, JavaScript, C / C++, R"/></td><td width="50%"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/toolkit-02.svg" width="100%" alt="Vision &amp; machine learning: PyTorch, OpenCV, YOLO, scikit-learn, XGBoost, LightGBM"/></td></tr>
+<tr><td width="50%"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/toolkit-03.svg" width="100%" alt="Data &amp; infrastructure: PostgreSQL, MongoDB, pgvector, Docker, Pandas, NumPy"/></td><td width="50%"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/toolkit-04.svg" width="100%" alt="Web &amp; backend: React, Next.js, FastAPI, Django REST, Vite, REST APIs"/></td></tr>
+<tr><td width="50%"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/toolkit-05.svg" width="100%" alt="AI &amp; orchestration: Gemini, Qwen, LangChain, Tool calling, Embeddings, Pydantic"/></td><td width="50%"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/toolkit-06.svg" width="100%" alt="Edge &amp; delivery: ESP32-S3, µT-Kernel, MQTT, Git, Pytest, CI/CD"/></td></tr>
 </table>
 
 <sub>Tools demonstrated in the repositories above and in the DevHasif project catalogue.</sub>
 
 ## Contributions
 
-<img src="./assets/section-04.svg" width="100%" alt="Contributions — public pull requests and activity"/>
+<a href="https://github.com/search?q=author%3AMuhammadHasifF+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/activity.svg" width="100%" alt="Public repository count and merged pull request history"/></a>
 
-<a href="https://github.com/search?q=author%3AMuhammadHasifF+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="./assets/activity.svg" width="100%" alt="Public repository and merged pull request counts, with monthly merged PR history." /></a>
+<!-- ACTIVITY:START -->
+**27 public repositories · 121 public merged PRs** (includes this profile repository)
 
-| Shared repository | Selected contributions |
-| :-- | :-- |
-| [ParkSmart SG](https://github.com/busyclasher/DS_-P3_76) | [Historical data and benchmarks](https://github.com/busyclasher/DS_-P3_76/pull/14) · [Place search ranking](https://github.com/busyclasher/DS_-P3_76/pull/12) · [Documentation](https://github.com/busyclasher/DS_-P3_76/pull/15) |
-| [Configurable Edge](https://github.com/junyonggoh2004/EMBSYS-P2-AAI15) | [ESP32-S3 port](https://github.com/junyonggoh2004/EMBSYS-P2-AAI15/pull/2) · [MQTT](https://github.com/junyonggoh2004/EMBSYS-P2-AAI15/pull/11) · [ML benchmarks](https://github.com/junyonggoh2004/EMBSYS-P2-AAI15/pull/12) |
-| [Purchase LARP](https://github.com/itsjustmdawg/SingHacks2026_Ripple_Purchase_Larp) | [Policy engine](https://github.com/itsjustmdawg/SingHacks2026_Ripple_Purchase_Larp/pull/4) · [Agent fixes](https://github.com/itsjustmdawg/SingHacks2026_Ripple_Purchase_Larp/pull/7) · [Frontend integration](https://github.com/itsjustmdawg/SingHacks2026_Ripple_Purchase_Larp/pull/6) |
+### Recent merged pull requests
 
-[All public merged PRs](https://github.com/search?q=author%3AMuhammadHasifF+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests) · [GitHub activity](https://github.com/MuhammadHasifF#year-list-container)
+- `2026-11-29` · <a href="https://github.com/busyclasher/DS_-P3_76/pull/16">Hasif/submission cleanup</a> — <sub>busyclasher/DS_-P3_76</sub>
+- `2026-11-28` · <a href="https://github.com/busyclasher/DS_-P3_76/pull/15">Submission README with diagrams; technical detail moves to docs/REFER…</a> — <sub>busyclasher/DS_-P3_76</sub>
+- `2026-11-28` · <a href="https://github.com/busyclasher/DS_-P3_76/pull/14">Benchmarks on the real readings, and the history load (B-02)</a> — <sub>busyclasher/DS_-P3_76</sub>
+- `2026-11-27` · <a href="https://github.com/busyclasher/DS_-P3_76/pull/13">Hasif/history fetch</a> — <sub>busyclasher/DS_-P3_76</sub>
+- `2026-11-26` · <a href="https://github.com/busyclasher/DS_-P3_76/pull/12">OneMap: put an exact or leading name match first; record live OneMap …</a> — <sub>busyclasher/DS_-P3_76</sub>
+- `2026-11-26` · <a href="https://github.com/busyclasher/DS_-P3_76/pull/11">Hasif/final</a> — <sub>busyclasher/DS_-P3_76</sub>
+- `2026-11-26` · <a href="https://github.com/busyclasher/DS_-P3_76/pull/10">Hasif/post tariff rerun</a> — <sub>busyclasher/DS_-P3_76</sub>
+- `2026-11-22` · <a href="https://github.com/junyonggoh2004/EMBSYS-P2-AAI15/pull/14">D4 live ml sitt</a> — <sub>junyonggoh2004/EMBSYS-P2-AAI15</sub>
+
+<sub>Last refreshed: 2026-12-04 SGT. Recent feed excludes profile maintenance.</sub>
+<!-- ACTIVITY:END -->
+
+[All public merged PRs](https://github.com/search?q=author%3AMuhammadHasifF+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests) · [GitHub contribution history](https://github.com/MuhammadHasifF#year-list-container)
 
 ---
 
-<sub>More detailed case studies and demos at <a href="https://dev-hasif.vercel.app">DevHasif</a>. Artwork and activity graphics are maintained in <a href="https://github.com/MuhammadHasifF/MuhammadHasifF">the profile source</a>. Activity snapshot dates are shown on the chart.</sub>
+<sub>Case studies and demos: <a href="https://dev-hasif.vercel.app">DevHasif</a> · <a href="https://github.com/MuhammadHasifF/MuhammadHasifF">Profile source</a></sub>
