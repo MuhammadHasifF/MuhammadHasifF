@@ -25,7 +25,7 @@ I build computer vision and multimodal AI systems, from model evaluation and dat
     <td width="50%" valign="top">
       <a href="https://github.com/MuhammadHasifF/ParkSmartSG"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/kyoto/parksmart.svg?v=4" width="100%" alt="ParkSmart SG comparing carpark prices and availability in Tampines Central"/></a>
       <h3><a href="https://github.com/MuhammadHasifF/ParkSmartSG">ParkSmart SG</a></h3>
-      <p>Combines live HDB and URA feeds with parking cost estimates and availability forecasts. Carpark and rate records live in PostgreSQL, with availability history in MongoDB.</p>
+      <p>Shows live HDB and URA availability, cost estimates, and forecasts. Stores carpark records and rates in PostgreSQL, with history in MongoDB.</p>
       <p><code>FastAPI</code> <code>PostgreSQL</code> <code>MongoDB</code></p>
       <details>
         <summary>Architecture and benchmarks</summary>
