@@ -1,48 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-  width="496" height="166" viewBox="0 0 496 166" role="img" aria-labelledby="title">
+  width="540" height="178" viewBox="0 0 540 178" role="img" aria-labelledby="title">
   <title id="title">Languages: Python, SQL, TypeScript, JavaScript, C / C++, R</title>
-  <defs>
-    <clipPath id="frame"><rect width="496" height="166" rx="16"/></clipPath>
-    <linearGradient id="hills" x2="100%" y2="100%">
-      <stop stop-color="#263628"/><stop offset="1" stop-color="#586041"/>
-    </linearGradient>
-    <linearGradient id="needle">
-      <stop stop-color="#d1d9a6" stop-opacity="0"/><stop offset=".53" stop-color="#d1d9a6"/>
-      <stop offset="1" stop-color="#d1d9a6" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="light">
-      <stop stop-color="#d1d9a6" stop-opacity=".36"/><stop offset="1" stop-color="#d1d9a6" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <style>
-    .light { animation: lantern 12s ease-in-out infinite; }
-    @keyframes lantern {
-      0%,100% { transform: translateX(0); opacity: .5; }
-      52% { transform: translateX(-55px); opacity: .94; }
-    }
-    @media (prefers-reduced-motion: reduce) { .light { animation: none; } }
-  </style>
-  <g clip-path="url(#frame)">
-    <rect width="496" height="166" fill="url(#hills)"/>
-    <ellipse class="light" cx="443" cy="12" rx="228" ry="126" fill="url(#light)"/>
-    <path d="M427 166 457 0m-37 103 26 5m-14-77 27 5M464 166 490 0m-33 105 26 4m-15-78 26 4"
-      fill="none" stroke="#d1d9a6" stroke-opacity=".22" stroke-width="2"/>
-    <rect x="18" y="18" width="4" height="31" rx="2" fill="#d1d9a6"/>
-    <text x="33" y="45" fill="#f5f2df" font-size="26" font-family="Georgia,serif">Languages</text>
-    <g font-family="system-ui,sans-serif"><rect x="18" y="66" width="146" height="33" rx="9" fill="#151d16" fill-opacity=".63" stroke="#d1d9a6" stroke-opacity=".42"/>
-    <circle cx="30" cy="82.5" r="2.5" fill="#d1d9a6"/>
-    <text x="41" y="87.5" fill="#f5f2df" font-size="16">Python</text><rect x="172" y="66" width="146" height="33" rx="9" fill="#151d16" fill-opacity=".63" stroke="#d1d9a6" stroke-opacity=".42"/>
-    <circle cx="184" cy="82.5" r="2.5" fill="#d1d9a6"/>
-    <text x="195" y="87.5" fill="#f5f2df" font-size="16">SQL</text><rect x="326" y="66" width="146" height="33" rx="9" fill="#151d16" fill-opacity=".63" stroke="#d1d9a6" stroke-opacity=".42"/>
-    <circle cx="338" cy="82.5" r="2.5" fill="#d1d9a6"/>
-    <text x="349" y="87.5" fill="#f5f2df" font-size="16">TypeScript</text><rect x="18" y="107" width="146" height="33" rx="9" fill="#151d16" fill-opacity=".63" stroke="#d1d9a6" stroke-opacity=".42"/>
-    <circle cx="30" cy="123.5" r="2.5" fill="#d1d9a6"/>
-    <text x="41" y="128.5" fill="#f5f2df" font-size="16">JavaScript</text><rect x="172" y="107" width="146" height="33" rx="9" fill="#151d16" fill-opacity=".63" stroke="#d1d9a6" stroke-opacity=".42"/>
-    <circle cx="184" cy="123.5" r="2.5" fill="#d1d9a6"/>
-    <text x="195" y="128.5" fill="#f5f2df" font-size="16">C / C++</text><rect x="326" y="107" width="146" height="33" rx="9" fill="#151d16" fill-opacity=".63" stroke="#d1d9a6" stroke-opacity=".42"/>
-    <circle cx="338" cy="123.5" r="2.5" fill="#d1d9a6"/>
-    <text x="349" y="128.5" fill="#f5f2df" font-size="16">R</text></g>
-    <path d="M18 153H478" stroke="url(#needle)" stroke-opacity=".55"/>
-    <rect x=".6" y=".6" width="494.8" height="164.8" rx="15.4" fill="none" stroke="#d1d9a6" stroke-opacity=".55"/>
+  <rect x="1" y="1" width="538" height="176" rx="19" fill="#1d1e1b" stroke="#4d4d45" stroke-width="2"/>
+  <g font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
+    <text x="29" y="53" fill="#f7f6f2" font-size="29" font-weight="650" letter-spacing="-.45">Languages</text>
+    <path d="M29 73H511" stroke="#4e4d43"/>
+    <text x="29" y="108" fill="#e0ded6" font-size="19">Python</text><text x="195" y="108" fill="#e0ded6" font-size="19">SQL</text><text x="361" y="108" fill="#e0ded6" font-size="19">TypeScript</text><text x="29" y="143" fill="#e0ded6" font-size="19">JavaScript</text><text x="195" y="143" fill="#e0ded6" font-size="19">C / C++</text><text x="361" y="143" fill="#e0ded6" font-size="19">R</text>
   </g>
 </svg>
