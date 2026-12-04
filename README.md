@@ -3,123 +3,103 @@
 <img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/profile/hasif-landscape.svg" width="100%" alt="Hasif in a Kyoto bamboo grove. AI engineering, computer vision, and data systems. Singapore."/>
 </picture></a></p>
 
-I build computer vision and multimodal AI systems, from model evaluation and data pipelines to the interfaces people use. I focus on reproducible experiments, grounded outputs, and privacy-aware design.
+I build computer vision and multimodal AI systems, from data pipelines and model evaluation to the interfaces people use. I focus on reproducible experiments, outputs grounded in evidence, and privacy-aware design.
 
 **[Portfolio](https://devhasif.vercel.app)** · [Projects](#user-content-selected-projects) · [Repositories](#user-content-repository-index) · [Toolkit](#user-content-engineering-toolkit) · [Contributions](#user-content-contributions)
 
 ## Selected projects
 
-### PitchProfile
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MuhammadHasifF/PitchProfile"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/gallery/pitchprofile.webp"></source><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/gallery/pitchprofile-live.webp" width="100%" alt="PitchProfile tracking players in a football match in real time"></picture></a>
+      <h3><a href="https://github.com/MuhammadHasifF/PitchProfile">PitchProfile</a></h3>
+      <p>Tracks and identifies players across full football matches, detects events, and computes 40+ statistics. Includes live inference and a browser demo.</p>
+      <p><code>PyTorch</code> <code>YOLO</code> <code>OpenCV</code></p>
+      <details>
+        <summary>Demo, models and data</summary>
+        <ul>
+        <li><a href="https://huggingface.co/spaces/havochadi/pitchprofile-football-detector">Try the model</a></li>
+        <li><a href="https://github.com/MuhammadHasifF/PitchProfile/blob/main/docs/COMPARISON.md">Model comparison</a></li>
+        <li><a href="https://github.com/MuhammadHasifF/PitchProfile/blob/main/docs/OUR_DATA.md">Dataset notes</a></li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MuhammadHasifF/ParkSmartSG"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/gallery/parksmart.webp" width="100%" alt="Two ParkSmart SG parking options with prices and available lots"></a>
+      <h3><a href="https://github.com/MuhammadHasifF/ParkSmartSG">ParkSmart SG</a></h3>
+      <p>Combines live HDB and URA feeds with cost estimates and forecasts. PostgreSQL stores carparks and rates, and MongoDB stores availability history.</p>
+      <p><code>FastAPI</code> <code>PostgreSQL</code> <code>MongoDB</code></p>
+      <details>
+        <summary>Architecture and benchmarks</summary>
+        <ul>
+        <li><a href="https://github.com/MuhammadHasifF/ParkSmartSG/blob/main/docs/ARCHITECTURE.md">System architecture</a></li>
+        <li><a href="https://github.com/MuhammadHasifF/ParkSmartSG/blob/main/docs/benchmarks/results-real/B-02-history-load.md">Historical load benchmark</a></li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MuhammadHasifF/ESP32-S3_Configurable_Edge"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/gallery/configurable-edge.svg" width="100%" alt="ESP32-S3 display, controller, and sensor boards on the workbench"></a>
+      <h3><a href="https://github.com/MuhammadHasifF/ESP32-S3_Configurable_Edge">Configurable Edge Platform</a></h3>
+      <p>Three ESP32-S3 boards share sensor data and inference results over MQTT. INT8 inference ran 1.36–3.35× faster with ESP-NN in my benchmarks.</p>
+      <p><code>C/C++</code> <code>µT-Kernel</code> <code>MQTT</code></p>
+      <details>
+        <summary>Hardware and benchmarks</summary>
+        <ul>
+        <li><a href="https://github.com/MuhammadHasifF/ESP32-S3_Configurable_Edge/blob/main/docs/d6/PEOPLE_COUNTER_LIVE_TEST_20261124.md">Live hardware test</a></li>
+        <li><a href="https://github.com/junyonggoh2004/EMBSYS-P2-AAI15/pull/12">INT8 benchmarks</a></li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/gallery/polarity.webp" width="100%" alt="Polarity breadboard and four camera calibration markers"></a>
+      <h3><a href="https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity">Polarity</a></h3>
+      <p>Checks breadboard wiring from camera images. It screens image quality, verifies the vision model’s output, and applies fixed rules to the feedback.</p>
+      <p><code>OpenCV</code> <code>Nemotron</code> <code>FastAPI</code></p>
+      <details>
+        <summary>Demo and evaluation</summary>
+        <ul>
+        <li><a href="https://youtu.be/ACN0nA6o1I4">Watch the demo</a></li>
+        <li><a href="https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity/blob/main/docs/ARCHITECTURE.md">Pipeline architecture</a></li>
+        <li><a href="https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity/blob/main/docs/EVAL_RESULTS.md">Evaluation notes</a></li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MuhammadHasifF/SIT_AIChallenge2026_CSIL"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/gallery/clinical-skills.webp" width="100%" alt="Clinical Skills Intelligence Lab public evidence-review demo"></a>
+      <h3><a href="https://github.com/MuhammadHasifF/SIT_AIChallenge2026_CSIL">Clinical Skills Intelligence Lab</a></h3>
+      <p>Combines pose and audio cues from physiotherapy videos so educators can review student demonstrations. Built as a proof of concept.</p>
+      <p><code>Computer vision</code> <code>Audio</code> <code>Python</code></p>
+      <details>
+        <summary>Demo and evidence</summary>
+        <ul>
+        <li><a href="https://csil-evidence-review-2026.brendanchan2122.chatgpt.site/">Open the demo</a></li>
+        <li><a href="https://github.com/MuhammadHasifF/SIT_AIChallenge2026_CSIL/blob/main/docs/11-multimodal-evidence-and-scoring-policy.md">Evidence pipeline</a></li>
+        </ul>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/gallery/purchase-larp.webp" width="100%" alt="Purchase LARP procurement app"></a>
+      <h3><a href="https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp">Purchase LARP</a></h3>
+      <p>Coordinates procurement agents and checks transactions against spending rules. Settles on the XRPL testnet after human approval.</p>
+      <p><code>Gemini</code> <code>XRPL</code> <code>TypeScript</code></p>
+      <details>
+        <summary>App, architecture and policy</summary>
+        <ul>
+        <li><a href="https://purchase-larp.vercel.app/">Open project</a></li>
+        <li><a href="https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp/blob/main/docs/architecture.md">System architecture</a></li>
+        <li><a href="https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp/blob/main/src/lib/policy/rules.ts">Policy rules</a></li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+</table>
 
-Tracks and identifies players across full football matches, detects events, and reports more than 40 statistics. Includes live inference and a browser demo.
-
-<p><a href="https://github.com/MuhammadHasifF/PitchProfile"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/profile/pitchprofile.webp" width="100%" alt="Live PitchProfile match footage with tracked players and a tactical map"/></a></p>
-
-PyTorch · YOLO · OpenCV · [Repository](https://github.com/MuhammadHasifF/PitchProfile)
-
-<details>
-<summary>Tracking preview, models, and data</summary>
-
-<p><picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/profile/pitchprofile.webp"/>
-<img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/profile/pitchprofile-tracking.webp" width="760" alt="PitchProfile following players during live match inference"/>
-</picture></p>
-
-<ul>
-<li><a href="https://huggingface.co/spaces/havochadi/pitchprofile-football-detector">Try the model</a></li>
-<li><a href="https://github.com/MuhammadHasifF/PitchProfile/blob/main/docs/COMPARISON.md">Model comparison</a></li>
-<li><a href="https://github.com/MuhammadHasifF/PitchProfile/blob/main/docs/OUR_DATA.md">Dataset notes</a></li>
-</ul>
-</details>
-
-### ParkSmart SG
-
-Shows live HDB and URA availability, cost estimates, and forecasts. Stores carpark records and rates in PostgreSQL, with history in MongoDB.
-
-<p><a href="https://github.com/MuhammadHasifF/ParkSmartSG"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/profile/parksmart.webp" width="100%" alt="ParkSmart SG comparing carpark prices and availability in Tampines Central"/></a></p>
-
-FastAPI · PostgreSQL · MongoDB · [Repository](https://github.com/MuhammadHasifF/ParkSmartSG)
-
-<details>
-<summary>Architecture and benchmarks</summary>
-
-<ul>
-<li><a href="https://github.com/MuhammadHasifF/ParkSmartSG/blob/main/docs/ARCHITECTURE.md">System architecture</a></li>
-<li><a href="https://github.com/MuhammadHasifF/ParkSmartSG/blob/main/docs/benchmarks/results-real/B-02-history-load.md">Historical load benchmark</a></li>
-</ul>
-</details>
-
-### Configurable Edge Platform
-
-Three ESP32-S3 boards share sensor data and inference results over MQTT. INT8 inference ran 1.36–3.35× faster with ESP-NN in my benchmarks.
-
-C/C++ · µT-Kernel · MQTT · [Repository](https://github.com/MuhammadHasifF/ESP32-S3_Configurable_Edge)
-
-<details>
-<summary>Workbench photos and benchmarks</summary>
-
-<p><a href="https://github.com/MuhammadHasifF/ESP32-S3_Configurable_Edge"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/profile/edge-platform.webp" width="760" alt="The wired ESP32-S3 processing and display boards on the workbench"/></a></p>
-
-<ul>
-<li><a href="https://github.com/MuhammadHasifF/ESP32-S3_Configurable_Edge/blob/main/docs/d6/PEOPLE_COUNTER_LIVE_TEST_20261124.md">Live hardware test</a></li>
-<li><a href="https://github.com/junyonggoh2004/EMBSYS-P2-AAI15/pull/12">INT8 benchmarks</a></li>
-</ul>
-</details>
-
-### Polarity
-
-Checks breadboard wiring from camera images. It screens image quality, validates the vision model’s output, and applies fixed rules to the feedback.
-
-OpenCV · Nemotron · FastAPI · [Repository](https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity)
-
-<details>
-<summary>Breadboard preview and evaluation</summary>
-
-<p><a href="https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/profile/polarity.webp" width="100%" alt="Real Polarity breadboard and camera calibration markers"/></a></p>
-
-<ul>
-<li><a href="https://youtu.be/ACN0nA6o1I4">Watch the demo</a></li>
-<li><a href="https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity/blob/main/docs/ARCHITECTURE.md">Pipeline architecture</a></li>
-<li><a href="https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity/blob/main/docs/EVAL_RESULTS.md">Evaluation notes</a></li>
-</ul>
-</details>
-
-### Clinical Skills Intelligence Lab
-
-A proof of concept that combines pose and audio evidence from physiotherapy practice videos so educators can review student demonstrations.
-
-Computer vision · Audio · Python · [Repository](https://github.com/MuhammadHasifF/SIT_AIChallenge2026_CSIL)
-
-<details>
-<summary>Demo preview and evidence pipeline</summary>
-
-<p><a href="https://github.com/MuhammadHasifF/SIT_AIChallenge2026_CSIL"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/profile/clinical-skills.webp" width="100%" alt="Clinical Skills Intelligence Lab public evidence-review demo"/></a></p>
-
-<ul>
-<li><a href="https://csil-evidence-review-2026.brendanchan2122.chatgpt.site/">Open the demo</a></li>
-<li><a href="https://github.com/MuhammadHasifF/SIT_AIChallenge2026_CSIL/blob/main/docs/11-multimodal-evidence-and-scoring-policy.md">Evidence pipeline</a></li>
-</ul>
-</details>
-
-### Purchase LARP
-
-Coordinates procurement agents, checks spending rules, and settles transactions on the XRPL testnet after human approval.
-
-Gemini · XRPL · TypeScript · [Repository](https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp)
-
-<details>
-<summary>App preview, architecture, and policy</summary>
-
-<p><a href="https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/profile/purchase-larp.webp" width="100%" alt="Purchase LARP live procurement application"/></a></p>
-
-<ul>
-<li><a href="https://purchase-larp.vercel.app/">Open project</a></li>
-<li><a href="https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp/blob/main/docs/architecture.md">System architecture</a></li>
-<li><a href="https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp/blob/main/src/lib/policy/rules.ts">Policy rules</a></li>
-</ul>
-</details>
-
-Collaborative projects describe the team’s work. My merged pull requests are listed below.
+Collaborative project descriptions cover the team’s work. My merged pull requests show what I contributed.
 
 ## Repository index
 
@@ -185,12 +165,11 @@ Collaborative projects describe the team’s work. My merged pull requests are l
 
 ## Engineering toolkit
 
-- **Languages** · Python · SQL · TypeScript · JavaScript · C / C++ · R
-- **Vision & machine learning** · PyTorch · OpenCV · YOLO · scikit-learn · XGBoost · LightGBM
-- **Data & infrastructure** · PostgreSQL · MongoDB · pgvector · Docker · Pandas · NumPy
-- **Web & backend** · React · Next.js · FastAPI · Django REST · Vite · REST APIs
-- **AI & orchestration** · Gemini · Qwen · LangChain · Tool calling · Embeddings · Pydantic
-- **Edge & delivery** · ESP32-S3 · µT-Kernel · MQTT · Git · Pytest · CI/CD
+<table>
+<tr><td width="50%"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/gallery/toolkit-01.svg" width="100%" alt="Languages: Python, SQL, TypeScript, JavaScript, C / C++, R"/></td><td width="50%"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/gallery/toolkit-02.svg" width="100%" alt="Vision &amp; machine learning: PyTorch, OpenCV, YOLO, scikit-learn, XGBoost, LightGBM"/></td></tr>
+<tr><td width="50%"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/gallery/toolkit-03.svg" width="100%" alt="Data &amp; infrastructure: PostgreSQL, MongoDB, pgvector, Docker, Pandas, NumPy"/></td><td width="50%"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/gallery/toolkit-04.svg" width="100%" alt="Web &amp; backend: React, Next.js, FastAPI, Django REST, Vite, REST APIs"/></td></tr>
+<tr><td width="50%"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/gallery/toolkit-05.svg" width="100%" alt="AI &amp; orchestration: Gemini, Qwen, LangChain, Tool calling, Embeddings, Pydantic"/></td><td width="50%"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/gallery/toolkit-06.svg" width="100%" alt="Edge &amp; delivery: ESP32-S3, µT-Kernel, MQTT, Git, Pytest, CI/CD"/></td></tr>
+</table>
 
 ## Contributions
 
