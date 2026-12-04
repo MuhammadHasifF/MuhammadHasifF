@@ -4,7 +4,7 @@ I’m an AI and software developer based in Singapore. My work spans computer vi
 
 I'm especially interested in how models behave beyond a notebook: reproducible experiments, grounded outputs, measurable performance, privacy-aware workflows and systems that can actually be used. This profile is an index of the code, experiments and collaborative projects behind that work.
 
-**[DevHasif — portfolio & case studies ↗](https://devhasif.vercel.app)** · [Projects](#selected-projects) · [Repository index](#repository-index) · [Toolkit](#engineering-toolkit) · [Contributions](#contributions)
+**[DevHasif — portfolio & case studies ↗](https://devhasif.vercel.app)** · [Projects](#user-content-selected-projects) · [Repository index](#user-content-repository-index) · [Toolkit](#user-content-engineering-toolkit) · [Contributions](#user-content-contributions)
 
 ## Selected projects
 
