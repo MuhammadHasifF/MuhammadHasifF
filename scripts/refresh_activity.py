@@ -80,22 +80,35 @@ def chart(public, total, labels, counts, stamp):
     for i, (label, value) in enumerate(zip(labels, counts)):
         x = 355 + i * 51.2
         h = max(2, 132 * value / maxval)
-        color = "#d2d6a0" if i == 11 else "#84a57a"
-        bars.append(f'<rect x="{x}" y="{199-h}" width="33" height="{h}" rx="3" fill="{color}"/>'
-                    f'<text x="{x+16.5}" y="{191-h}" text-anchor="middle" fill="#e0e8d5" font-size="12">{value}</text>'
-                    f'<text x="{x+16.5}" y="220" text-anchor="middle" fill="#b1c2a9" font-size="10">{label}</text>')
+        fill = "url(#recent)" if i == 11 else "url(#standard)"
+        bars.append(f'<rect x="{x}" y="{199-h}" width="33" height="{h}" rx="3" fill="{fill}"/>'
+                    f'<text x="{x+16.5}" y="{191-h}" text-anchor="middle" fill="#f4f1dc" font-size="13">{value}</text>'
+                    f'<text x="{x+16.5}" y="220" text-anchor="middle" fill="#e2d9ba" font-size="11">{label}</text>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="265" viewBox="0 0 1000 265" role="img" aria-labelledby="title">
 <title id="title">Public GitHub activity: {public} repositories, {total} merged pull requests</title>
-<rect width="1000" height="265" rx="12" fill="#18271f"/><path d="M322 24v216" stroke="#425a47"/>
-<g font-family="Arial, sans-serif"><text x="28" y="35" fill="#aebfa6" font-size="12" letter-spacing="2">PUBLIC REPOSITORIES</text>
-<text x="26" y="91" fill="#f2f0e4" font-size="48" font-weight="600">{public}</text>
-<text x="28" y="127" fill="#aebfa6" font-size="12" letter-spacing="2">MERGED PULL REQUESTS</text>
-<text x="26" y="183" fill="#f2f0e4" font-size="48" font-weight="600">{total}</text>
-<text x="28" y="234" fill="#aebfa6" font-size="12">Updated {stamp} SGT · public only</text>
-<text x="350" y="35" fill="#aebfa6" font-size="12" letter-spacing="2">MERGED PRS / LAST 12 COMPLETE MONTHS</text>
-<path d="M350 199H970M350 159H970M350 119H970M350 79H970" stroke="#46604a" stroke-opacity=".45" fill="none"/>
+<defs>
+  <linearGradient id="field" x2="100%" y2="92%">
+    <stop stop-color="#23372b"/><stop offset=".55" stop-color="#384730"/><stop offset="1" stop-color="#4b3e29"/>
+  </linearGradient>
+  <linearGradient id="standard" x2="0" y2="100%">
+    <stop stop-color="#c8d3a1"/><stop offset="1" stop-color="#829762"/>
+  </linearGradient>
+  <linearGradient id="recent" x2="0" y2="100%">
+    <stop stop-color="#f0d099"/><stop offset="1" stop-color="#b28a52"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="998" height="263" rx="17" fill="url(#field)" stroke="#8f8666"/>
+<rect x="13" y="13" width="298" height="239" rx="13" fill="#19281e" fill-opacity=".54"/>
+<path d="M323 24v216M350 199H970M350 159H970M350 119H970M350 79H970" stroke="#bfc693" stroke-opacity=".31" fill="none"/>
+<g font-family="Arial, sans-serif">
+<text x="28" y="35" fill="#d8d9b7" font-size="12" letter-spacing="2">PUBLIC REPOSITORIES</text>
+<text x="26" y="91" fill="#f5f2df" font-size="48" font-family="Georgia,serif">{public}</text>
+<text x="28" y="127" fill="#d8d9b7" font-size="12" letter-spacing="2">MERGED PULL REQUESTS</text>
+<text x="26" y="183" fill="#f5f2df" font-size="48" font-family="Georgia,serif">{total}</text>
+<text x="28" y="234" fill="#d8d9b7" font-size="13">Updated {stamp} SGT · public only</text>
+<text x="350" y="35" fill="#e2d9ba" font-size="13" letter-spacing="1.7">MERGED PRS / LAST 12 COMPLETE MONTHS</text>
 {''.join(bars)}
-<text x="350" y="242" fill="#aebfa6" font-size="11">Authored PRs in public repositories · includes own and shared repositories</text>
+<text x="350" y="242" fill="#e2d9ba" font-size="12">Authored PRs in public repositories · includes own and shared repositories</text>
 </g></svg>
 '''
 
