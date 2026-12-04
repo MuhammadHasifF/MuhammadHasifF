@@ -1,4 +1,4 @@
-<a href="https://devhasif.vercel.app"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/hero.svg" width="100%" alt="Muhammad Hasif — AI engineering, computer vision and data systems"/></a>
+<a href="https://devhasif.vercel.app"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/showcase/kyoto.svg" width="100%" alt="Muhammad Hasif — AI engineering, computer vision and data systems"/></a>
 
 I’m an AI and software developer based in Singapore. My work spans computer vision, multimodal AI, data engineering and full-stack systems, from training and evaluating models to building the pipelines, interfaces and infrastructure around them.
 
@@ -11,11 +11,13 @@ I'm especially interested in how models behave beyond a notebook: reproducible e
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/MuhammadHasifF/PitchProfile"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/showcase/pitchprofile.svg" width="100%" alt="PitchProfile match centre showing tracked players and the pitch map"/></a><br>
 <strong><a href="https://github.com/MuhammadHasifF/PitchProfile">PitchProfile</a></strong><br><sub>COMPUTER VISION / SPORTS ANALYTICS</sub>
 <p>Full-match tracking, player identification, event recognition and 40+ statistics. Live inference and a browser-based model demo.</p>
 <code>PyTorch</code> <code>YOLO</code> <code>OpenCV</code><br><a href="https://huggingface.co/spaces/havochadi/pitchprofile-football-detector">Try the model</a>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/MuhammadHasifF/ParkSmartSG"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/showcase/parksmart.svg" width="100%" alt="ParkSmart SG comparing carpark prices and availability in Tampines Central"/></a><br>
 <strong><a href="https://github.com/MuhammadHasifF/ParkSmartSG">ParkSmart SG</a></strong><br><sub>DATA ENGINEERING / URBAN ANALYTICS</sub>
 <p>Live HDB and URA feeds, historical availability forecasting, tariff calculations and a dual-database architecture.</p>
 <code>FastAPI</code> <code>PostgreSQL</code> <code>MongoDB</code>
@@ -23,11 +25,13 @@ I'm especially interested in how models behave beyond a notebook: reproducible e
 </tr>
 <tr>
 <td valign="top">
+<a href="https://github.com/MuhammadHasifF/ESP32-S3_Configurable_Edge"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/showcase/configurable-edge.svg" width="100%" alt="The wired ESP32-S3 processing and display boards on the workbench"/></a><br>
 <strong><a href="https://github.com/MuhammadHasifF/ESP32-S3_Configurable_Edge">Configurable Edge Platform</a></strong><br><sub>EMBEDDED ML / REAL-TIME SYSTEMS</sub>
 <p>Three-board MQTT sensing and inference demo. My INT8 benchmarks measured 1.36–3.35× acceleration using ESP-NN on ESP32-S3.</p>
 <code>C/C++</code> <code>µT-Kernel</code> <code>MQTT</code>
 </td>
 <td valign="top">
+<a href="https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/showcase/polarity.svg" width="100%" alt="Real Polarity breadboard and camera calibration markers"/></a><br>
 <strong><a href="https://github.com/MuhammadHasifF/NebiusxNVDIA2026_Polarity">Polarity</a></strong><br><sub>MULTIMODAL AI / PHYSICAL SYSTEMS</sub>
 <p>Camera-based breadboard feedback with quality gates, schema-validated vision judgments and deterministic verdicts. </p>
 <code>OpenCV</code> <code>Nemotron</code> <code>FastAPI</code><br><a href="https://youtu.be/ACN0nA6o1I4">Watch the demo</a>
@@ -35,11 +39,13 @@ I'm especially interested in how models behave beyond a notebook: reproducible e
 </tr>
 <tr>
 <td valign="top">
+<a href="https://github.com/MuhammadHasifF/SIT_AIChallenge2026_CSIL"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/showcase/clinical-skills.svg" width="100%" alt="Clinical Skills Intelligence Lab public evidence-review demo"/></a><br>
 <strong><a href="https://github.com/MuhammadHasifF/SIT_AIChallenge2026_CSIL">Clinical Skills Intelligence Lab</a></strong><br><sub>HEALTHCARE AI / MULTIMODAL REVIEW</sub>
 <p>Proof of concept for educator review of physiotherapy practice videos, combining pose and audio evidence. Not a clinically validated assessment tool.</p>
 <code>Computer vision</code> <code>Audio</code> <code>Python</code>
 </td>
 <td valign="top">
+<a href="https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp"><img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/showcase/purchase-larp.svg" width="100%" alt="Purchase LARP live procurement application"/></a><br>
 <strong><a href="https://github.com/MuhammadHasifF/SingHacks2026_Ripple_PurchaseLarp">Purchase LARP</a></strong><br><sub>AGENTIC AI / TRANSACTION SYSTEMS</sub>
 <p>Multi-agent procurement with deterministic policy checks, human approval and XRPL testnet settlement.</p>
 <code>Gemini</code> <code>XRPL</code> <code>TypeScript</code><br><a href="https://purchase-larp.vercel.app/">Open project</a>
