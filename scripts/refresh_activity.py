@@ -80,23 +80,23 @@ def chart(public, total, labels, counts, stamp):
     for i, (label, value) in enumerate(zip(labels, counts)):
         x = 355 + i * 51.2
         h = max(2, 132 * value / maxval)
-        fill = "#ceb88e" if i == 11 else "#929688"
+        fill = "#dcc496" if i == 11 else "#8ba487"
         bars.append(f'<rect x="{x}" y="{199-h}" width="33" height="{h}" rx="3" fill="{fill}"/>'
-                    f'<text x="{x+16.5}" y="{191-h}" text-anchor="middle" fill="#f4f1dc" font-size="13">{value}</text>'
-                    f'<text x="{x+16.5}" y="220" text-anchor="middle" fill="#e2d9ba" font-size="11">{label}</text>')
+                    f'<text x="{x+16.5}" y="{191-h}" text-anchor="middle" fill="#f8f4e7" font-size="13">{value}</text>'
+                    f'<text x="{x+16.5}" y="220" text-anchor="middle" fill="#c7d4c5" font-size="11">{label}</text>')
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="265" viewBox="0 0 1000 265" role="img" aria-labelledby="title">
 <title id="title">Public GitHub activity: {public} repositories, {total} merged pull requests</title>
-<rect x="1" y="1" width="998" height="263" rx="20" fill="#1d1e1b" stroke="#494a42" stroke-width="2"/>
-<path d="M322 26v213M350 199H970M350 159H970M350 119H970M350 79H970" stroke="#68695d" stroke-opacity=".52" fill="none"/>
+<rect width="1000" height="265" rx="20" fill="#1a251d"/>
+<path d="M322 26v213M350 199H970M350 159H970M350 119H970M350 79H970" stroke="#536754" stroke-opacity=".6" fill="none"/>
 <g font-family="system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">
-<text x="30" y="42" fill="#dedbd0" font-size="14">Public repositories</text>
+<text x="30" y="42" fill="#c7d4c5" font-size="14">Public repositories</text>
 <text x="28" y="91" fill="#f7f6f2" font-size="45" font-weight="650">{public}</text>
-<text x="30" y="132" fill="#dedbd0" font-size="14">Merged pull requests</text>
+<text x="30" y="132" fill="#c7d4c5" font-size="14">Merged pull requests</text>
 <text x="28" y="181" fill="#f7f6f2" font-size="45" font-weight="650">{total}</text>
-<text x="30" y="234" fill="#bfbfb3" font-size="13">Updated {stamp} SGT · public only</text>
+<text x="30" y="234" fill="#c7d4c5" font-size="13">Updated {stamp} SGT · public only</text>
 <text x="350" y="43" fill="#f0eee5" font-size="16" font-weight="600">Merged PRs · last 12 complete months</text>
 {''.join(bars)}
-<text x="350" y="242" fill="#bfbfb3" font-size="12">Authored PRs in personal and shared public repositories</text>
+<text x="350" y="242" fill="#c7d4c5" font-size="12">Authored PRs in personal and shared public repositories</text>
 </g></svg>
 '''
 
