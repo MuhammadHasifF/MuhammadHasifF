@@ -1,9 +1,9 @@
 <p><a href="https://devhasif.vercel.app"><picture>
-<source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/profile/hasif-portrait.svg"/>
-<img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/profile/hasif-landscape.svg" width="100%" alt="Hasif in a Kyoto bamboo grove. AI engineering, computer vision, and data systems. Singapore."/>
+<source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/profile/hasif-header-mobile.svg"/>
+<img src="https://raw.githubusercontent.com/MuhammadHasifF/MuhammadHasifF/main/assets/profile/hasif-header.svg" width="100%" alt="Hasif in a Kyoto bamboo grove. AI engineering, Singapore."/>
 </picture></a></p>
 
-I build computer vision and multimodal AI systems, from data pipelines and model evaluation to the interfaces people use. I focus on reproducible experiments, outputs grounded in evidence, and privacy-aware design.
+I build computer vision and multimodal AI systems, from data pipelines and model evaluation to user-facing apps.
 
 **[Portfolio](https://devhasif.vercel.app)** · [Projects](#user-content-selected-projects) · [Repositories](#user-content-repository-index) · [Toolkit](#user-content-engineering-toolkit) · [Contributions](#user-content-contributions)
 
